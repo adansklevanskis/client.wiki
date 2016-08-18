@@ -1,5 +1,7 @@
 * Architecture Overview
 
+The architecture overview tries do show how client Api works.
+
 ![Architecture Overview](https://github.com/adansklevanskis/client/blob/master/Overview.png)
 
 - Persistence
@@ -19,7 +21,7 @@ The aim of this mechanism is to enable unit testing of each layer. The applicati
 
 - Project Dependency
 
-This project has this depencies modules:
+This project has this dependencies modules:
 
 * Express
 * NodeJs 
