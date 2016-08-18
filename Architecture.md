@@ -21,14 +21,13 @@ The aim of this mechanism is to enable unit testing of each layer. The applicati
 
 This project has this depencies modules:
 
-Express
-NodeJs 
-mocha was used for unit test
-mongoose 
-config
-cors
-assert
-npm
+* Express
+* NodeJs 
+* mocha
+* mongoose 
+* config
+* cors
+* assert
 
 - Continuos Integration
 
